@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
-  s.name             = 'Emailvalidation'
-  s.version          = '0.1.0'
+  s.name             = 'EmailvalidationIO'
+  s.version          = '0.1.1'
   s.summary          = 'Swift client for emailvalidation.io API.'
   s.description      = 'Email validation lookups. See https://emailvalidation.io/docs/'
   s.homepage         = 'https://emailvalidation.io'
