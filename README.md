@@ -5,7 +5,7 @@
 
 ## Installation
 ```ruby
-pod 'Emailvalidation', :git => 'https://github.com/martechdev/emailvalidation-ios.git', :tag => '0.1.0'
+pod 'EmailvalidationIO', :git => 'https://github.com/martechdev/emailvalidation-ios.git', :tag => '0.1.0'
 ```
 
 ## Usage
