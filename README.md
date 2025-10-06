@@ -14,3 +14,13 @@ import Emailvalidation
 let client = EmailValidationClient(configuration: .init(apiKey: "YOUR_API_KEY"))
 let result = try await client.validate(email: "user@example.com") 
 ```
+
+## Examples
+
+### Validate a list of emails
+```swift
+for e in ["user@example.com", "test@invalid"] {
+  let res = try await client.validate(email: e)
+  print(res)
+}
+```
